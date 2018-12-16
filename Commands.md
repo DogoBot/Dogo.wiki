@@ -8,8 +8,7 @@ Some commands has also a minimun argumentation rule, that means you need to supp
 Eg: ``dg!help hello world``.
 
 ## Well, let's to the command list:
-<a href="#Help"></a>
-<a href="#help"></a>
+
 ### Help
 * Aliases: ``plsSendHelp``
 * No Minimun Arguments
