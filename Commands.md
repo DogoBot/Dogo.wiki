@@ -1,4 +1,3 @@
-# Commands
 Dogo actually detents a wonderful command system, that let you, dear users, to interact with me. Currently, I can answear your commands if I can send messages at the channel (else you will be just ignored 😢).
 Officially, Dogo considers messages who starts with ``dg!`` (or a mention to it) as commands. Well, confusing. Isn't it? I'll explain you better:
 Just imagine I have a command called "hello".
